@@ -1,1 +1,1 @@
-Welcome to the Angular Testing Workshop.
+Welcome to the Angular Testing Workshop!
