@@ -1,0 +1,1 @@
+Cypress with json mocks
