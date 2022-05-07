@@ -1,0 +1,1 @@
+Set up linting and husky
