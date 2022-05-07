@@ -1,0 +1,1 @@
+Setting up Jest for testing Angular apps with Nx
