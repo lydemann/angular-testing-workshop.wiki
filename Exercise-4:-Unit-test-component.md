@@ -1,0 +1,1 @@
+Unit test component with snapshots, routing, spectator and mocks
