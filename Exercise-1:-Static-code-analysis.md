@@ -266,7 +266,7 @@ We already set it up in the `.huskyrc` file so we just need:
 
 # Self-check
 
-
+Make an arbitrary change in a `.ts`and `.scss` file, make a git commit and see that it gets formatted.
 
 
 
