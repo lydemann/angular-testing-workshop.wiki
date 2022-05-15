@@ -7,7 +7,6 @@ In this exercise, we implement tests for a component, service, pipe, and directi
 
 
 <details><summary>Solution</summary><blockquote>
-```
 	describe('get todo list', () => {
 		it('should show three todo items', waitForAsync(() => {
 			const todoListSandboxService = spectator.inject(TodoListFacadeService);
@@ -25,7 +24,7 @@ In this exercise, we implement tests for a component, service, pipe, and directi
 			expect(spectator.queryAll('[data-test=todo-item]').length).toBe(3);
 		}));
 	});
-´´´
+`dfdf`
 </blockquote></details>
 
 
