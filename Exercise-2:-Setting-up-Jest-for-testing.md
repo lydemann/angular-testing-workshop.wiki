@@ -2,9 +2,17 @@ In this exercise, we implement tests for a component, service, pipe, and directi
 
 # Exercise
 
-
-
 ## Test component
+
+
+### Solution
+
+> dfdf
+dfdfdf
+dfdfdfdf
+dfdfdfd
+
+
 
 ## Test service
 
