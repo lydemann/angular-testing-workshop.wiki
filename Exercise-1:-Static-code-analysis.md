@@ -58,6 +58,7 @@ The actual configuration of ESLint is not that important. The main point of lint
 
 You can use this `.eslintrc.json` file that is using nx's eslint configuration:
 
+`.eslintrc.json`:
 ```
 {
 	"root": true,
@@ -156,8 +157,78 @@ You can use this `.eslintrc.json` file that is using nx's eslint configuration:
 }
 ```
 
+Note, that you have to install the plugins mentioned in the config for it to work.
+
+## Stylelint
+
+Stylelint is for enforcing design principles for css/scss files.
+
+You can install style lint with the command:
+
+```
+npm i -D stylelint stylelint-config-prettier stylelint-config-standard stylelint-scss
+```
+
+Also, includes some helpful plugins.
+
+You then create a `.stylelintrc.json` file:
+
+.stylelintrc.json
+```
+{
+	"extends": ["stylelint-config-standard", "stylelint-config-prettier"],
+	"plugins": ["stylelint-scss"],
+	"ignoreFiles": ["libs/**/_normalize.scss"],
+	"rules": {
+		"color-named": [
+			"never",
+			{
+				"ignore": ["inside-function"]
+			}
+		],
+		"selector-pseudo-element-no-unknown": [
+			true,
+			{
+				"ignorePseudoElements": ["ng-deep"]
+			}
+		],
+		"at-rule-no-unknown": [
+			true,
+			{
+				"ignoreAtRules": [
+					"for",
+					"if",
+					"else",
+					"each",
+					"function",
+					"return",
+					"extend",
+					"include",
+					"mixin"
+				]
+			}
+		],
+		"color-hex-length": null,
+		"max-nesting-depth": [
+			3,
+			{
+				"ignoreAtRules": ["include"]
+			}
+		],
+		"property-no-vendor-prefix": true,
+		"selector-max-id": 0,
+		"selector-type-no-unknown": [
+			true,
+			{
+				"ignore": ["custom-elements"]
+			}
+		],
+		"value-no-vendor-prefix": true
+	}
+}
 
 
+```
 
 
 
