@@ -18,7 +18,7 @@ Create a file called `.huskyrc`:
 	"hooks": {
 		"commit-msg": "commitlint --config commitlint.config.js -E HUSKY_GIT_PARAMS",
 		"pre-commit": "lint-staged",
-		"pre-push": "npm run test:pr",
+		"pre-push": "",
 		"post-merge": "post-npm-install"
 	}
 }
@@ -159,6 +159,32 @@ You can use this `.eslintrc.json` file that is using nx's eslint configuration:
 
 Note, that you have to install the plugins mentioned in the config for it to work.
 
+## Prettier
+
+Prettier isn't exactly static code analysis but it is helpful for automatic code formating in your repository.
+
+Install prettier:
+
+`npm i prettier -D`
+
+
+We can create a prettier config as:
+`.prettierrc`
+```
+{
+	"printWidth": 80,
+	"tabWidth": 2,
+	"useTabs": true,
+	"semi": true,
+	"singleQuote": true,
+	"trailingComma": "all",
+	"bracketSpacing": true,
+	"arrowParens": "avoid",
+	"jsxSingleQuote": true,
+	"endOfLine": "lf"
+}
+```
+
 ## Stylelint
 
 Stylelint is for enforcing design principles for css/scss files.
@@ -229,6 +255,18 @@ You then create a `.stylelintrc.json` file:
 
 
 ```
+
+## post-npm-install
+
+Post merge npm install is hooked up to the post-merge git hook with Husky.
+
+We already set it up in the `.huskyrc` file so we just need:
+
+`npm i -D post-npm-install`
+
+# Self-check
+
+
 
 
 
