@@ -1,6 +1,8 @@
-In this exercise, we implement tests for a component, service, pipe and directive.
+In this exercise, we implement tests for a component, service, pipe, and directive.
 
 # Exercise
+
+
 
 ## Test component
 
