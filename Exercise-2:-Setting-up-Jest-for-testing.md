@@ -373,3 +373,8 @@ We want unit tests to before we push code to git, so we add `npm run test:pr` to
 
 # Self-Check
 
+Run all tests with:
+
+`nx run-many --all --target=test`
+
+And makes sure they are all passing.
