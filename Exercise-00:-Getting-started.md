@@ -4,7 +4,7 @@ First of all, we need to clone the repo:
 
 - [ ] On your console, please run:
 ```
-https://github.com/lydemann/angular-testing-workshop
+git clone https://github.com/lydemann/angular-testing-workshop
 ```
 
 You will see the repository has branches for the different exercises.
