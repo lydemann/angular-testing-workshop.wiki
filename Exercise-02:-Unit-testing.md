@@ -82,6 +82,7 @@ We will be using Spectator to write a test for `todo-list-facade.service.ts`.
 - [ ] Write the test "should save todo item"
 
 <details><summary>Solution</summary><blockquote>
+
 ```
 import { TestBed } from '@angular/core/testing';
 import { createSpyObject } from '@ngneat/spectator/jest';
@@ -140,7 +141,7 @@ describe('Service: TodoListFacadeService', () => {
 		});
 	});
 });
-´´´
+```
 
 </blockquote></details>
 
