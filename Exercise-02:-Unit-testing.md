@@ -1,5 +1,7 @@
 In this exercise, we implement tests for a component, service, pipe, and directive.
 
+Hint: if you got lost, you can always check out the corresponding branch for the lab. If you want to start over, you can reset it by typing executing `git reset --hard origin/exercise-1`
+
 # Exercise
 
 ## Test component
