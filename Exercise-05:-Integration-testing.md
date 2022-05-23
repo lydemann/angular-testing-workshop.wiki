@@ -48,6 +48,7 @@ We will cover integration tests for the different use cases of the todo app.
 		cy.get('[data-test=todo-item]').should('have.length', 5);
 	}
 ```
+</blockquote></details>
 
 ## Delete todo item
 
@@ -67,6 +68,8 @@ We will cover integration tests for the different use cases of the todo app.
 		cy.contains(todoList[0].title).should('not.exist');
 	}
 ```
+
+</blockquote></details>
 
 # Self-check
 
