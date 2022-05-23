@@ -64,7 +64,7 @@ In `spinner.component` there is some logic to show a refresh tip after a certain
 
 - [ ] Write a test to cover "should show show refresh tip after spinner time threshold" using `fakeAsync`
 
-<blockquote>Solution<details>
+<details><summary>Solution</summary><blockquote>
 
 ```
 import { fakeAsync, tick } from '@angular/core/testing';
