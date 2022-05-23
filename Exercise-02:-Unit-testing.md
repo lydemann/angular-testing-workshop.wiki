@@ -65,8 +65,6 @@ describe('TodoListComponent', () => {
 
 			spectator.detectChanges();
 
-			// expect(spectator.element).toMatchInlineSnapshot();
-
 			expect(spectator.queryAll('[data-test=todo-item]').length).toBe(3);
 		}));
 	});
