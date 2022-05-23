@@ -1,1 +1,0 @@
-Testing pipe with spectator
