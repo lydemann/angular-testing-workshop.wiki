@@ -70,4 +70,4 @@ jobs:
 
 </blockquote></details>
 
-- [ ] Make a pull request and see the build run
+- [ ] 3. Make a pull request and see the build run
