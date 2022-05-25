@@ -74,3 +74,5 @@ jobs:
 </blockquote></details>
 
 - [ ] 3. Make a pull request and see the build run
+
+Example of the pipeline running on Azure Pipelines: https://dev.azure.com/christian0385/christian/_build?definitionId=11
