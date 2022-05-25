@@ -1,5 +1,7 @@
 In this exercise, we will set up a pipeline to run our build, test, lint, and e2e tests on each pull request with Azure Pipelines.
 
+Hint: if you got lost, you can always check out the corresponding branch for the lab. If you want to start over, you can reset it by typing executing `git reset --hard origin/exercise-7`
+
 # Exercise
 
 We will set up our pipeline to run build, test, lint, and e2e tests only for affected apps.
