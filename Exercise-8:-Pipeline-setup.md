@@ -12,6 +12,7 @@ We will set up our pipeline to run build, test, lint, and e2e tests only for aff
 
 <details><summary>Solution</summary><blockquote>
 tools/pipelines/pipeline.yml
+
 ```
 trigger:
   - master
